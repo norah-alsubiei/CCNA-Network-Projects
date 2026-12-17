@@ -1,33 +1,33 @@
-# Campus Network Lab: VLANs, Trunking, Inter-VLAN Routing and VTP
+# CCNA Network Projects
  
-A hands-on Cisco lab built in Packet Tracer as part of my CCNA studies. It designs, builds, tests and troubleshoots a small multi-department campus network, then deliberately breaks it to show how a common VTP mistake causes an outage and how to prevent it.
-
-## Objectives
+Hands-on Cisco networking labs built while studying for the CCNA. Each lab is designed, built, tested and documented in Packet Tracer, with the topology, addressing plan, test results and troubleshooting notes included.
  
-By the end of this project the network should:
+## About
  
-1. Be addressed efficiently by splitting one private block into right-sized subnets (VLSM).
-2. Separate three departments and a management network into their own VLANs across two switches.
-3. Allow hosts in different VLANs to communicate through a router.
-4. Reach a simulated ISP using static routing, including a default route.
-5. Use VTP to distribute the VLAN database, with DTP controlled on every trunk.
-6. Include a documented failure scenario with a root-cause explanation and a fix.
-
-# Planned devices:
-- 1 router for inter-VLAN routing and the edge
-- 1 router acting as the simulated ISP
-- 2 switches linked by a trunk
-- At least 2 PCs per department, spread across both switches
-
-## Network requirements
+I'm Norah, an IT graduate (B.Sc. Information Technology, Prince Mohammad Bin Fahd University) holding the CCNA, CompTIA Network+ and CompTIA ITF+ certifications. This repository is where I turn what I study into working, documented networks.
  
-| Network | VLAN ID | Hosts needed |
-|---|---|---|
-| Administration | 10 | 50 |
-| Sales | 20 | 25 |
-| IT | 30 | 10 |
-| Management (switches and router) | 99 | 5 |
-| Router-to-ISP link | none | point-to-point |
+## Labs
  
-- Base block to subnet: `192.168.10.0/24`
-- Unused native VLAN for trunks: 596
+| # | Lab | Topics | Status |
+|---|---|---|---|
+| 01 | [Campus Network](./01-campus-network) | VLSM, VLANs, trunking, inter-VLAN routing, static routing, DTP, VTP | Completed |
+ 
+More labs will be added here as I finish them.
+ 
+## How each lab is organized
+ 
+Every lab lives in its own numbered folder and follows the same layout:
+ 
+- `README.md`: objectives, topology, requirements, test plan and results
+- `lab-files/`: the Packet Tracer file
+- `configs/`: saved device configurations
+- `docs/`: addressing plan, test results and troubleshooting log
+- `screenshots/`: evidence for each phase
+ 
+## Tools
+ 
+- Cisco Packet Tracer
+ 
+## Contact
+ 
+Khobar, Saudi Arabia
