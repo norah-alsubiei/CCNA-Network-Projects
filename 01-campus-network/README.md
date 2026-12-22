@@ -24,6 +24,7 @@ By the end of this project the network should:
 | Sales | 20 | 25 |
 | IT | 30 | 10 |
 
- 
+ <img width="1076" height="698" alt="image" src="https://github.com/user-attachments/assets/857876d5-1bd6-44a6-8c4e-e901fa599049" />
+
 - Base block to subnet: `192.168.10.0/24`
 - Unused native VLAN for trunks: 596
