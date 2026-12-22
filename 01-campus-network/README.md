@@ -7,7 +7,7 @@ A hands-on Cisco lab built in Packet Tracer as part of my CCNA studies. It desig
 By the end of this project the network should:
  
 1. Be addressed efficiently by splitting one private block into right-sized subnets (VLSM).
-2. Separate three departments and a management network into their own VLANs across two switches.
+2. Separate three departments into their own VLANs across two switches.
 3. Allow hosts in different VLANs to communicate through a router.
 4. Reach a simulated ISP using static routing, including a default route.
 5. Use VTP to distribute the VLAN database, with DTP controlled on every trunk.
@@ -26,7 +26,6 @@ By the end of this project the network should:
 | Administration | 10 | 50 |
 | Sales | 20 | 25 |
 | IT | 30 | 10 |
-| Management (switches and router) | 99 | 5 |
 | Router-to-ISP link | none | point-to-point |
  
 - Base block to subnet: `192.168.10.0/24`
