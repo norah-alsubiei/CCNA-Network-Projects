@@ -23,7 +23,7 @@ By the end of this project the network should:
 | Administration | 10 | 50 |
 | Sales | 20 | 25 |
 | IT | 30 | 10 |
-| Router-to-ISP link | none | point-to-point |
+
  
 - Base block to subnet: `192.168.10.0/24`
 - Unused native VLAN for trunks: 596
