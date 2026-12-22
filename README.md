@@ -21,7 +21,6 @@ Every lab lives in its own numbered folder and follows the same layout:
 - `README.md`: objectives, topology, requirements, test plan and results
 - `lab-files/`: the Packet Tracer file
 - `configs/`: saved device configurations
-- `docs/`: addressing plan, test results and troubleshooting log
 - `screenshots/`: evidence for each phase
  
 ## Tools
