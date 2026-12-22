@@ -9,13 +9,10 @@ By the end of this project the network should:
 1. Be addressed efficiently by splitting one private block into right-sized subnets (VLSM).
 2. Separate three departments into their own VLANs across two switches.
 3. Allow hosts in different VLANs to communicate through a router.
-4. Reach a simulated ISP using static routing, including a default route.
-5. Use VTP to distribute the VLAN database, with DTP controlled on every trunk.
-6. Include a documented failure scenario with a root-cause explanation and a fix.
+4. Use VTP to distribute the VLAN database, with DTP controlled on every trunk.
 
 # Planned devices:
 - 1 router for inter-VLAN routing and the edge
-- 1 router acting as the simulated ISP
 - 2 switches linked by a trunk
 - At least 2 PCs per department, spread across both switches
 
